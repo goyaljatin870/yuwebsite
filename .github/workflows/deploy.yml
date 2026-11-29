@@ -37,6 +37,7 @@ jobs:
         run: CI=false npm run build
         env:
           CI: false
+          PUBLIC_URL: /yuwebsite
           GENERATE_SOURCEMAP: false
           NODE_OPTIONS: "--max_old_space_size=4096"
 
