@@ -175,3 +175,51 @@
   }
 }
 
+/* Core Members — 4 columns (24 members: symmetric 4 / 3 / 2 / 1) */
+.members-grid-core {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+.team-block--core .member-card,
+.team-block--core .member-card-inner {
+  min-height: 235px;
+}
+.team-block--core .member-card-face {
+  padding: 24px 16px;
+  justify-content: center;
+}
+.team-block--core .member-avatar {
+  width: 72px;
+  height: 72px;
+  font-size: 1.35rem;
+}
+.team-block--core .member-name {
+  font-size: 1.08rem;
+}
+.team-block--core .member-role {
+  margin-top: 4px;
+  font-size: 0.76rem;
+}
+
+@media (max-width: 1024px) {
+  .members-grid-core {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+@media (max-width: 768px) {
+  .members-grid-core {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+@media (max-width: 480px) {
+  .members-grid-core {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+}
+

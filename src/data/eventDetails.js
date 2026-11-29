@@ -122,7 +122,7 @@ export const eventDetails = {
     ]
   },
   5: {
-    title: "Utsav-e-Solace",
+    title: "Utsav-e-Solace 2025",
     subtitle: "A Donation Drive — A Celebration Carried by Hearts",
     details: {
       date: "27th October – 9th November, 2025",
@@ -355,17 +355,18 @@ export const eventDetails = {
     ]
   },
   13: {
-    title: "Daan Utsav",
-    subtitle: "The Festival of Giving — Celebrating Compassion & Community Action",
+    title: "Utsav-e-Solace 2026",
+    subtitle: "The Festival of Giving — In Collaboration with Rotaract Club of TIET",
     details: {
-      date: "First Week of November 2026",
+      date: "28th October – 4th November, 2026",
       venue: "Thapar Campus & Patiala City",
       category: "Social Impact & Community Service",
-      expectedDate: "First Week of November 2026",
+      collaboration: "Rotaract Club of TIET",
+      participants: "400–500 volunteers",
       target: "Campus students, faculty, and local underprivileged communities",
-      organizedBy: "Youth United – Patiala Chapter"
+      organizedBy: "Youth United – Patiala Chapter & Rotaract Club of TIET"
     },
-    about: "Daan Utsav (India's Festival of Giving) is Youth United's major upcoming initiative celebrating the joy of selfless giving and community support. Held during the first week of November 2026, this week-long festival brings together students, faculty, and volunteers to bridge societal gaps and spread happiness to those in need across Patiala.\n\nFrom donation drives for warm clothes, books, and essential supplies to interactive sessions with children from underprivileged schools, Daan Utsav embodies the fundamental ethos of Youth United — that small acts of kindness, when multiplied by thousands of students, can transform communities.",
+    about: "Utsav-e-Solace (India's Festival of Giving) was conducted by Youth United from 28th October to 4th November 2026 in collaboration with the Rotaract Club of TIET. The week-long festival brought together 400–500 student volunteers, faculty, and supporters to bridge societal gaps and spread happiness to those in need across Patiala.\n\nFrom donation drives for warm clothes, books, and essential supplies to interactive sessions with children from underprivileged communities, Utsav-e-Solace embodied the fundamental ethos of Youth United — that small acts of kindness, when multiplied by students, can transform communities.",
     highlights: [
       {
         title: "Wall of Kindness & Collection Kiosks",
@@ -373,19 +374,47 @@ export const eventDetails = {
       },
       {
         title: "Community Outreach & Distribution",
-        content: "Volunteer distribution teams visiting slum settlements, eldercare homes, and foster shelters across Patiala to deliver care packages and essentials directly to families."
+        content: "Volunteer distribution teams visited local settlements, eldercare homes, and foster shelters across Patiala to deliver care packages and essentials directly to families."
       },
       {
-        title: "Student Engagement & Joy of Giving",
-        content: "Interactive stalls, awareness sessions, and acts-of-kindness boards engaging the entire student body in volunteering and ethical social action."
+        title: "Collaborative Impact with Rotaract Club of TIET",
+        content: "Jointly organized stalls, awareness sessions, and acts-of-kindness drives engaging the campus community in volunteering and ethical social action."
       }
     ],
-    purpose: "Daan Utsav is not merely about donations; it is about building empathy, fostering a culture of active citizenship among university students, and ensuring that no one in our local community feels neglected or unseen as winter approaches.",
+    purpose: "Utsav-e-Solace was about building empathy, fostering a culture of active citizenship among university students, and ensuring that no one in our local community feels neglected or unseen as winter approaches.",
     impact: [
-      "Mobilizing hundreds of student volunteers for meaningful grassroots service",
-      "Collecting and distributing warm winter clothes and essential supplies across Patiala",
-      "Fostering direct connection between university students and local communities in need",
-      "Creating an inspiring, campus-wide culture of kindness rooted in dignity and compassion"
+      "Mobilized student volunteers across Youth United and Rotaract Club of TIET for grassroots service",
+      "Collected and distributed warm winter clothes and essential supplies across Patiala",
+      "Fostered direct connection between university students and local communities in need",
+      "Strengthened a campus-wide culture of kindness rooted in dignity and compassion"
+    ]
+  },
+  14: {
+    title: "UMANG 2027",
+    subtitle: "A Playground Where Everyone Belongs — Returning Mid February 2027",
+    details: {
+      date: "Mid February, 2027",
+      venue: "Thapar Institute",
+      category: "Children & Community",
+      expectedDate: "Mid February 2027",
+      organizedBy: "Youth United – Patiala Chapter"
+    },
+    about: "UMANG 2027 is Youth United's upcoming flagship day of joy, sports, and creative engagement for children from Masti Ki Pathshala and local communities. Returning in mid-February 2027, the celebration brings children onto the Thapar campus for a day filled with laughter, handcrafted games, traditional sports, and shared memories.",
+    highlights: [
+      {
+        title: "Mini Game Zone",
+        content: "Handcrafted games and interactive challenges designed by Youth United volunteers to encourage teamwork, confidence, and problem-solving."
+      },
+      {
+        title: "Traditional Games & Creative Corners",
+        content: "Group sports like Kho-Kho, Pithu, and Dodgeball alongside face painting, art corners, and community celebrations."
+      }
+    ],
+    purpose: "UMANG creates a welcoming space where every child can play, express themselves freely, and feel inspired by stepping onto a university campus.",
+    impact: [
+      "Providing a joyful, inclusive day on campus for children from local learning centers",
+      "Encouraging confidence and teamwork through group games and creative activities",
+      "Connecting Youth United volunteers directly with children in the Patiala community"
     ]
   }
 };

@@ -231,4 +231,51 @@ export const techMembers = [
   },
 ];
 
+const CORE_LIST = [
+  { name: 'Aarav Singla', instagram: 'itz_aarav_singla' },
+  { name: 'Aarushi Goyal', instagram: 'aarushiiii025' },
+  { name: 'Abhinav Singla', instagram: 'abhixsinglaa' },
+  { name: 'Anshi', instagram: 'itsanshigarg' },
+  { name: 'Anushka Tripathi', instagram: '_.anushka.irl_' },
+  { name: 'Armaan Aggarwal', instagram: 'armaan.aggarwal21' },
+  { name: 'Avnish Garg', instagram: 'avnish_garg120' },
+  { name: 'Bhavneet Kaur', instagram: 'bhavneet_13' },
+  { name: 'Bhavya Garg', instagram: 'bhavyagarg74' },
+  { name: 'Dhruv Goyal', instagram: null },
+  { name: 'Hammad Tanweer', instagram: 'hmdred7' },
+  { name: 'Hitakshi Sarwal', instagram: 'hitakshisarwal' },
+  { name: 'Khushi Mittal', instagram: 'khushiiii_.05' },
+  { name: 'Khushpreet', instagram: '404_khush_' },
+  { name: 'Manthan Batra', instagram: 'manthanbatra19' },
+  { name: 'Parth Jindal', instagram: 'parthh_31' },
+  { name: 'Purva Goyal', instagram: 'purva.goyal20' },
+  { name: 'Sanyam Sharma', instagram: 'issokie_sanyam' },
+  { name: 'Tanmay Khurana', instagram: 'tanmayboi' },
+  { name: 'Tarni Gupta', instagram: 'tarni_g.19' },
+  { name: 'Uday Shekhawat', instagram: '_udayshekhawat' },
+  { name: 'Vansh Veer Mittal', instagram: '_vanshveermittal_' },
+  { name: 'Yashansh Gupta', instagram: 'gyashansh03' },
+  { name: 'Yashnavi Saxena', instagram: 'yashnavi09x' },
+].sort((a, b) => a.name.localeCompare(b.name));
+
+function getInitials(name) {
+  const parts = name.trim().split(/\s+/);
+  if (parts.length === 1) {
+    return parts[0].slice(0, 2).toUpperCase();
+  }
+  return `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase();
+}
+
+export const coreMembers = CORE_LIST.map(({ name, instagram }, index) => ({
+  id: `core-${index + 1}`,
+  name,
+  initials: getInitials(name),
+  role: 'Core Member',
+  year: '2nd Year',
+  leadership: false,
+  ...(instagram
+    ? { socials: { instagram: `https://www.instagram.com/${instagram}/` } }
+    : {}),
+}));
+
 export default members;

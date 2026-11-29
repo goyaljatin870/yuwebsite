@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import members, { facultyMembers } from '../data/members';
+import members, { coreMembers, facultyMembers } from '../data/members';
 import MemberCard from '../components/sections/MemberCard/MemberCard';
 import { triggerReveal } from '../utils/reveal';
 import '../components/sections/MemberCard/MemberCard.css';
@@ -7,11 +7,12 @@ import '../components/sections/EventCard/EventCard.css';
 import '../components/sections/About/About.css';
 import './MembersPage.css';
 
-/** Order: All → Faculty → hierarchy (matches org structure). */
+/** Order: All → Faculty → Executive Board → Core. */
 const ROLE_TABS = [
   { key: 'All', label: 'All' },
   { key: 'Faculty', label: 'Faculty' },
   { key: 'executive-board', label: 'Executive Board' },
+  { key: 'core', label: 'Core' },
 ];
 
 export default function MembersPage() {
@@ -21,6 +22,7 @@ export default function MembersPage() {
 
   const showFaculty = active === 'All' || active === 'Faculty';
   const showExecutiveBoard = active === 'All' || active === 'executive-board';
+  const showCore = active === 'All' || active === 'core';
 
   const row1Members = members.filter(m => m.row === 1);
   const row2Members = members.filter(m => m.row === 2);
@@ -77,6 +79,14 @@ export default function MembersPage() {
                 <div className="members-grid-row-3">
                   {row3Members.map(m => <MemberCard key={m.id} member={m} />)}
                 </div>
+              </div>
+            </div>
+          )}
+          {showCore && (
+            <div className="team-block team-block--core" style={{ marginTop: showFaculty || showExecutiveBoard ? 48 : 32 }}>
+              <h3 className="team-block-title">Core</h3>
+              <div className="members-grid-core">
+                {coreMembers.map(m => <MemberCard key={m.id} member={m} />)}
               </div>
             </div>
           )}

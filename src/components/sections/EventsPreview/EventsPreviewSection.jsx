@@ -5,15 +5,15 @@ import { getAssetUrl } from '../../../utils/assetUrl';
 import './EventsPreviewSection.css';
 
 const PREVIEW_EVENT = {
-  id: 13,
+  id: 14,
   category: 'UPCOMING CELEBRATION',
-  dateBadge: 'Expected: First Week of November 2026',
-  title: 'DAAN UTSAV',
+  dateBadge: 'Expected: Mid February 2027',
+  title: 'UMANG 2027',
   description:
-    'A nationwide festival of giving celebrated by Youth United through community donation drives, volunteer action, and spreading kindness to underprivileged families across Patiala.',
+    'A heartfelt day of sports, handcrafted games, creativity, and shared laughter for children from Masti Ki Pathshala and local communities on Thapar’s campus.',
 };
 
-const PREVIEW_BANNER_PATH = '/images/events/utsav-e-solace-preview.png';
+const PREVIEW_BANNER_PATH = '/images/events/umang-2027-home.jpeg';
 
 export default function EventsPreviewSection() {
   const { navigateTo } = usePage();
@@ -30,11 +30,11 @@ export default function EventsPreviewSection() {
         </div>
         <div
           className="event-banner reveal delay-3"
-          onClick={() => navigateTo('event-detail', 13)}
+          onClick={() => navigateTo('event-detail', 14)}
           onKeyDown={(event) => {
             if (event.key === 'Enter' || event.key === ' ') {
               event.preventDefault();
-              navigateTo('event-detail', 13);
+              navigateTo('event-detail', 14);
             }
           }}
           role="button"
@@ -55,7 +55,7 @@ export default function EventsPreviewSection() {
               ) : (
                 <RemoteImage
                   src={PREVIEW_BANNER_PATH}
-                  alt="Daan Utsav — Festival of Giving"
+                  alt="UMANG 2027 — A Playground Where Everyone Belongs"
                   className="event-banner-photo"
                   width={1200}
                   height={600}
@@ -63,7 +63,7 @@ export default function EventsPreviewSection() {
               )
             ) : (
               <div className="event-banner-img-ph">
-                <i className="fa-solid fa-gift"></i>
+                <i className="fa-solid fa-child-reaching"></i>
                 <span>{PREVIEW_EVENT.category}</span>
               </div>
             )}
@@ -83,7 +83,7 @@ export default function EventsPreviewSection() {
                 type="button"
                 onClick={(e) => {
                   e.stopPropagation();
-                  navigateTo('event-detail', 13);
+                  navigateTo('event-detail', 14);
                 }}
               >
                 Learn More

@@ -1,17 +1,31 @@
 const events = [
   {
+    id: 14,
+    title: 'UMANG 2027',
+    cardSize: 'large',
+    displayOrder: 1,
+    category: 'Children',
+    date: 'Mid February 2027',
+    location: 'Thapar Campus',
+    attendeesNote: 'Upcoming • Mid Feb 2027',
+    description:
+      'Youth United’s upcoming celebration of joy, sports, handcrafted games, and creative activities for children from Masti Ki Pathshala and local communities, returning in mid-February 2027.',
+    icon: 'fa-solid fa-child-reaching',
+    image: '/images/events/umang.jpg',
+  },
+  {
     id: 13,
-    title: 'Daan Utsav',
+    title: 'Utsav-e-Solace 2026',
     cardSize: 'large',
     displayOrder: 1,
     category: 'Social Impact',
-    date: 'Nov 1–7, 2026',
+    date: 'Oct 28 – Nov 4, 2026',
     location: 'Thapar Campus & Patiala City',
-    attendeesNote: 'Upcoming • Nov 2026',
+    attendeesNote: '400–500 volunteers',
     description:
-      'India’s festival of giving celebrated by Youth United through campus-wide donation drives, collection kiosks, volunteer outreach, and spreading kindness to underprivileged communities across Patiala.',
+      'India’s festival of giving conducted by Youth United as Utsav-e-Solace from 28th October to 4th November 2026 in collaboration with Rotaract Club of TIET, featuring campus-wide donation drives, collection kiosks, and community outreach across Patiala.',
     icon: 'fa-solid fa-gift',
-    image: '/images/events/utsav-e-solace-preview.png',
+    image: '/images/events/utsav-e-solace-2026.jpg',
   },
   {
     id: 12,
@@ -128,7 +142,7 @@ const events = [
   },
   {
     id: 5,
-    title: 'Utsav-e-Solace',
+    title: 'Utsav-e-Solace 2025',
     cardSize: 'medium',
     displayOrder: 9,
     category: 'Social Impact',

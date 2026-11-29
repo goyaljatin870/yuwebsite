@@ -52,16 +52,18 @@ export default function MemberCard({ member }) {
           <div className="member-info">
             <h3 className="member-name">{name}</h3>
             <p className="member-role">{role}</p>
-            <div className="member-meta">
-              {faculty ? (
-                <>
-                  <span><i className="fa-solid fa-building-columns"></i> {department}</span>
-                  <span><i className="fa-solid fa-chalkboard-user"></i> Thapar Institute</span>
-                </>
-              ) : (
-                <span><i className="fa-solid fa-graduation-cap"></i> {year}</span>
-              )}
-            </div>
+            {(faculty || year) && (
+              <div className="member-meta">
+                {faculty ? (
+                  <>
+                    <span><i className="fa-solid fa-building-columns"></i> {department}</span>
+                    <span><i className="fa-solid fa-chalkboard-user"></i> Thapar Institute</span>
+                  </>
+                ) : (
+                  <span><i className="fa-solid fa-graduation-cap"></i> {year}</span>
+                )}
+              </div>
+            )}
             {bio && <p className="member-bio">{bio}</p>}
           </div>
         </div>
