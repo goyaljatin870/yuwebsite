@@ -87,7 +87,7 @@ export default function ApplicationForm() {
     try {
       const googleSheetUrl =
         process.env.REACT_APP_GOOGLE_SHEET_URL ||
-        'https://script.google.com/macros/s/AKfycbxavdbbKLTw2Gesvjs1fTnvZq4DUNmYEvNzlWUb3zY6Vo_jNTWcziKahhsNzXFt7tCMAQ/exec';
+        'https://script.google.com/macros/s/AKfycbxV9zzvBO3JoWTQJtDnLgxcRSuqe4jwzYhaWGl7FyenWvTvyOgigGAcBsoNpz5-c8wH/exec';
       const isSupabaseConfigured =
         process.env.REACT_APP_SUPABASE_URL &&
         !process.env.REACT_APP_SUPABASE_URL.includes('placeholder');
