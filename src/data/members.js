@@ -247,7 +247,7 @@ const CORE_LIST = [
   { name: 'Khushi Mittal', instagram: 'khushiiii_.05' },
   { name: 'Khushpreet', instagram: '404_khush_' },
   { name: 'Manthan Batra', instagram: 'manthanbatra19' },
-  { name: 'Parth Jindal', instagram: 'parthh_31' },
+  { name: 'Parth Jindal', instagram: 'parthh__31' },
   { name: 'Purva Goyal', instagram: 'purva.goyal20' },
   { name: 'Sanyam Sharma', instagram: 'issokie_sanyam' },
   { name: 'Tanmay Khurana', instagram: 'tanmayboi' },
